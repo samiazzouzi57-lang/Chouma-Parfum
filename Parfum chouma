@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Chouma Parfum</title>
+<style>
+body{font-family:Arial;margin:0;background:#f5f5f5}
+header{background:black;color:white;text-align:center;padding:30px}
+h1{margin:0}
+.hero{padding:40px;text-align:center;background:white}
+.container{display:flex;flex-wrap:wrap;justify-content:center;padding:20px}
+.card{background:white;width:280px;margin:15px;padding:15px;border-radius:12px;box-shadow:0 0 10px #ccc}
+img{width:100%;border-radius:10px}
+.price{color:#e60000;font-size:22px;font-weight:bold}
+button{background:black;color:white;border:none;padding:12px;width:100%;cursor:pointer;margin-top:10px;font-size:16px}
+footer{text-align:center;padding:20px;background:black;color:white;margin-top:30px}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>CHOUMA PARFUM</h1>
+<p>Sentir bon ne doit pas coûter cher</p>
+</header>
+
+<div class="hero">
+<h2>Parfums équivalents haute qualité</h2>
+<p>Tenue longue durée • Livraison partout au Maroc</p>
+<h3 class="price">Seulement 50 DH</h3>
+</div>
+
+<div class="container">
+
+<div class="card">
+<img src="parfum1.jpg">
+<h3>FM024</h3>
+<p>Notes fruitées, jasmin et musc. Parfum intense et élégant.</p>
+<p class="price">50 DH</p>
+<button onclick="window.open('https://wa.me/212XXXXXXXXX?text=Je veux commander FM024')">
+Commander sur WhatsApp
+</button>
+</div>
+
+<div class="card">
+<img src="parfum2.jpg">
+<h3>FM008</h3>
+<p>Notes florales et vanillées, tenue longue durée.</p>
+<p class="price">50 DH</p>
+<button onclick="window.open('https://wa.me/212XXXXXXXXX?text=Je veux commander FM008')">
+Commander sur WhatsApp
+</button>
+</div>
+
+</div>
+
+<footer>
+<p>Livraison rapide • Paiement à la livraison</p>
+<p>WhatsApp : +212 XXX XXX XXX</p>
+</footer>
+
+</body>
+</html>
